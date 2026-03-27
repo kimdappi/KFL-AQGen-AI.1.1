@@ -8,7 +8,6 @@ __pycache__/
 # === 가상환경 / 환경파일 ===
 .venv/
 venv/
-env/
 .env
 .env.*
 *.env
@@ -19,14 +18,6 @@ checkpoints/
 *.log
 
 # === 시스템 / IDE 관련 ===
-.DS_Store
-Thumbs.db
 .vscode/
 .idea/
 *.iml
-
-
-
-# === Git 관련 ===
-.git/
-.env/
